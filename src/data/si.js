@@ -33,7 +33,7 @@ export const dishesSi = {
   ...composed,
   'Seafood Mongolian Rice': 'සීෆුඩ් මොන්ගෝලියන් රයිස්',
   'Chicken Biriyani': 'චිකන් බිරියානි',
-  'Sri Lankan Omelette': 'ශ්‍රී ලාංකික ඔම්ලට්',
+  'Sri Lankan Omelette': 'ශ්‍රී ලංකන් ඔම්ලට්',
   'Cheese Tomato Omelette': 'චීස් තක්කාලි ඔම්ලට්',
   'Cheese Chicken Omelette': 'චීස් චිකන් ඔම්ලට්',
   'Devilled Chicken': 'ඩෙවල්ඩ් චිකන්',
