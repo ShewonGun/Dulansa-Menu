@@ -49,7 +49,11 @@ export const dishesSi = {
   'Devilled Cuttlefish': 'ඩෙවල්ඩ් දැල්ලන්',
   'Hot Butter Cuttlefish': 'හොට් බටර් දැල්ලන්',
   'Fish Stew': 'ෆිෂ් ස්ටූ',
+  'Fried Fish': 'ෆ්‍රයිඩ් ෆිෂ්',
+  'Cashew Plate': 'කජු ප්ලේට්',
   'Hot Butter Mushrooms': 'හොට් බටර් හතු',
+  'Sausages': 'සොසේජස්',
+  'French Fries': 'ෆ්‍රෙන්ච් ෆ්‍රයිස්',
   'Boiled Vegetables': 'තම්බපු එළවළු',
   'Fruit Plate': 'ෆ්‍රූට් ප්ලේට්',
 }
